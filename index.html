@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alghaleya Almahmeed, cybersecurity student in Bahrain</title>
+<meta name="description" content="Portfolio of Alghaleya Almahmeed: OT security, security operations and threat intelligence projects, internships and certifications.">
+<meta property="og:title" content="Alghaleya Almahmeed, cybersecurity">
+<meta property="og:description" content="OT security, security operations and threat intelligence. See OTRION, a tool that finds industrial devices without sending them a packet.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alghaleya6.github.io/">
+<meta property="og:image" content="https://alghaleya6.github.io/img/share.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231c2547'/%3E%3Cpath d='M8 24 16 8l8 16M11.500 18h9' fill='none' stroke='%237fd1c7' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css?v=5">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#about">Alghaleya Almahmeed</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" aria-label="Switch between light and dark">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.500" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.500a8.500 8.500 0 0 1 0 17z" fill="currentColor"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+<section id="about" class="hero wrap">
+  <img class="portrait" src="img/portrait.webp" width="1086" height="1086" alt="Portrait of Alghaleya Almahmeed">
+  <div>
+    <h1>Alghaleya Almahmeed</h1>
+    <p class="lead">I am a cybersecurity student in Bahrain. I work on security operations, threat intelligence and the networks that run industrial plants.</p>
+    <p class="actions">
+      <a class="btn main" href="#projects">See my projects</a>
+      <a class="btn" href="Alghaleya_Almahmeed_CV.pdf?v=2">Open my CV</a>
+    </p>
+    <dl class="facts">
+      <div><dt>Studying</dt><dd>Bachelor of ICT, Cyber Security, at Bahrain Polytechnic. Final year.</dd></div>
+      <div><dt>Latest training</dt><dd>Security operations at Beyon Cyber, September to December 2026.</dd></div>
+      <div><dt>Certified</dt><dd>Cisco CCNA and Fortinet NSE 1, 2 and 3.</dd></div>
+      <div><dt>Looking for</dt><dd>Work in OT security or threat intelligence.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section id="projects" class="band">
+  <div class="wrap">
+    <h2>OTRION</h2>
+    <p class="lead">Water plants and power grids run on small controllers. Many are old, and scanning them can stop a real process. OTRION finds them by listening to a copy of the network traffic. It never sends them anything.</p>
+    <p class="note">My graduation project, built during my placement at Beyon Cyber in 2026.</p>
+
+    <div class="listen">
+      <div class="panel">
+        <h3>What it heard in my virtual water plant</h3>
+        <dl>
+          <div><dt>Listening time</dt><dd><span id="sec">15</span> seconds</dd></div>
+          <div><dt>Devices found</dt><dd><span id="found">10</span> of 10</dd></div>
+          <div><dt>Named correctly</dt><dd><span id="named">9</span> of 10</dd></div>
+          <div class="zero"><dt>Packets sent</dt><dd>0</dd></div>
+        </dl>
+        <button class="btn light" id="play" type="button">Replay the listening</button>
+        <p class="small">The replay is sped up. The order of the devices is only for show.</p>
+        <p class="sr" id="say" aria-live="polite"></p>
+      </div>
+      <ul class="devices" id="devices">
+        <li class="unknown"><b>Unknown PLC</b><span>Storage tank</span><em>It gives no identity, so OTRION does not guess.</em></li>
+        <li><b>Moxa ioLogik E1212</b><span>Well pump station</span><em>Its name is in one register, its firmware in another.</em></li>
+        <li><b>WAGO 750-352</b><span>Treatment building</span><em>Three registers hold 10, 750 and 352.</em></li>
+        <li><b>Schneider M221</b><span>Chlorine dosing</span><em>It gives the same answer to two different questions.</em></li>
+        <li><b>Moxa ioLogik E1242</b><span>Booster station</span><em>Its name is in one register, its firmware in another.</em></li>
+        <li><b>Schneider M221</b><span>Fluoride dosing</span><em>It gives the same answer to two different questions.</em></li>
+        <li><b>Siemens RTU3031C</b><span>Reservoir</span><em>It reports 4 binary points and 2 analog points.</em></li>
+        <li><b>ABB REF615</b><span>First power feeder</span><em>One of its readings is the grid frequency, 50.00 Hz.</em></li>
+        <li><b>Hitachi Energy RTU500</b><span>Substation</span><em>It reports 5 binary points and 3 analog points.</em></li>
+        <li><b>ABB REF615</b><span>Second power feeder</span><em>One of its readings is the grid frequency, 49.98 Hz.</em></li>
+      </ul>
+    </div>
+
+    <div class="split">
+      <div>
+        <h3>How it works</h3>
+        <ol class="steps">
+          <li><b>Listen.</b> It decodes Modbus/TCP and DNP3 traffic from a mirror port.</li>
+          <li><b>Name.</b> Fixed rules turn the traffic into a vendor, a model and a firmware version.</li>
+          <li><b>Match.</b> It checks each device against CISA advisories and the National Vulnerability Database.</li>
+          <li><b>Rank.</b> It puts the riskiest findings first and flags weak points in the network design.</li>
+        </ol>
+      </div>
+      <div>
+        <h3>What I found</h3>
+        <p>OTRION reported 27 possible exposures. I checked each one against its CISA or NVD source. The highest risk was <span class="nw">CVE-2020-12516</span> on the WAGO device.</p>
+        <p>It is a proof of concept, tested only on simulated devices. In a harder test with 16 look-alike devices, 7 got a wrong name. An engineer should confirm each name on site.</p>
+        <p class="tools">Python, Scapy, FastAPI, SQLite, Streamlit, STIX 2.1, Docker, EVE-NG, Wireshark, pytest</p>
+        <p><a class="link" href="https://github.com/alghaleya6/otrion-core-code">Read the main code on GitHub</a></p>
+      </div>
+    </div>
+
+    <div class="shots" data-shots>
+      <div class="track" tabindex="0" role="group" aria-label="OTRION screenshots">
+        <figure><img src="img/otrion-home.webp" width="1500" height="756" loading="lazy" alt="OTRION home page with 12 assets, 27 findings and 3 design warnings"><figcaption>The home page. The 12 assets are the ten devices and two computers.</figcaption></figure>
+        <figure><img src="img/otrion-listen.webp" width="1500" height="749" loading="lazy" alt="OTRION listening for 15 seconds and showing 1,018 packets heard"><figcaption>A live listen of 15 seconds. It heard 1,018 packets.</figcaption></figure>
+        <figure><img src="img/otrion-report.webp" width="1500" height="754" loading="lazy" alt="OTRION exposure report with findings per vendor and match type"><figcaption>The exposure report, with findings from all the test sites together.</figcaption></figure>
+        <figure><img src="img/otrion-map.webp" width="1500" height="750" loading="lazy" alt="OTRION network map with lines from the control computers to the devices they poll"><figcaption>The network map. Red boxes have findings.</figcaption></figure>
+        <figure class="fit"><img src="img/otrion-lab.webp" width="1500" height="1260" loading="lazy" alt="Drawing of the virtual water plant with an office level, a control room and a factory floor"><figcaption>The virtual water plant I tested it in.</figcaption></figure>
+        <figure class="fit"><img src="img/otrion-design.webp" width="1500" height="816" loading="lazy" alt="OTRION design diagram, from passive discovery to threat data, risk ranking and dashboard"><figcaption>How the parts of OTRION fit together.</figcaption></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="more">
+  <h2 id="more">More projects</h2>
+  <p class="lead">Open any picture to see it larger.</p>
+  <ul class="jump">
+    <li><a href="#soc">TechSecure SOC</a></li>
+    <li><a href="#ids">AI threat detection</a></li>
+    <li><a href="#web">Web application security test</a></li>
+    <li><a href="#network">Defense in Depth network</a></li>
+    <li><a href="#grc">Risk and compliance in Eramba</a></li>
+    <li><a href="#ml">Finding attacks with machine learning</a></li>
+    <li><a href="#parkaat">Parkaat smart parking</a></li>
+  </ul>
+  <div class="grid">
+  <article class="project" id="soc">
+    <div class="shots" data-shots>
+      <div class="track" tabindex="0" role="group" aria-label="TechSecure SOC pictures">
+        <figure><img src="img/soc-dashboard.webp" width="1500" height="744" loading="lazy" alt="Wazuh overview with three active agents and alerts by severity"><figcaption>The Wazuh overview, with alerts sorted by severity.</figcaption></figure>
+        <figure class="fit dark"><img src="img/soc-design.webp" width="638" height="972" loading="lazy" alt="Diagram of the SOC in five zones, with machines, detection, threat intelligence, automation and staff roles"><figcaption>The SOC design, in five zones.</figcaption></figure>
+        <figure><img src="img/soc-block.webp" width="1500" height="715" loading="lazy" alt="Wazuh event list with failed SSH logins, a brute force alert and a blocked host"><figcaption>Wazuh sees the brute force attack and blocks the host.</figcaption></figure>
+        <figure><img src="img/soc-playbook.webp" width="1500" height="822" loading="lazy" alt="Shuffle playbook that responds to a brute force alert"><figcaption>The playbook that responds to a brute force alert.</figcaption></figure>
+        <figure><img src="img/soc-agents.webp" width="1500" height="694" loading="lazy" alt="Wazuh list of three connected machines"><figcaption>The machines that send logs to Wazuh.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h3>TechSecure SOC</h3>
+      <p class="note">2026. I was SOC architect and infrastructure lead.</p>
+      <p>A security operations centre, or SOC, watches computers for attacks and responds to them. This is a small one in a lab, for a fictional company called TechSecure. It was then attacked on purpose to see if it worked.</p>
+      <h4>What was done</h4>
+      <ul class="dots">
+        <li>I designed the SOC and set up the virtual machines and the Wazuh server that collects the logs.</li>
+        <li>Wazuh collected logs from Windows, Linux and the Suricata network sensor.</li>
+        <li>The SOC was tested with three attacks. Wazuh blocked the brute force address, quarantined the malware test file and disabled the new suspicious account.</li>
+        <li>An automatic playbook ran in 17 seconds and sent a Telegram alert within 30 seconds.</li>
+        <li>Three threat intelligence sources check addresses and files.</li>
+      </ul>
+      <p class="tools">Wazuh, Suricata, Shuffle, MISP, VirusTotal, AlienVault OTX</p>
+    </div>
+  </article>
+  <article class="project" id="ids">
+    <div class="shots" data-shots>
+      <div class="track" tabindex="0" role="group" aria-label="AI threat detection pictures">
+        <figure><img src="img/ids-scan.webp" width="1120" height="560" loading="lazy" alt="The detection tool listing 74 reconnaissance alerts during a network scan"><figcaption>The tool during a network scan.</figcaption></figure>
+        <figure><img src="img/ids-flood.webp" width="910" height="455" loading="lazy" alt="The detection tool listing 245 denial of service alerts during a UDP flood"><figcaption>The tool during a UDP flood.</figcaption></figure>
+        <figure class="fit dark"><img src="img/ids-lab.webp" width="957" height="638" loading="lazy" alt="Diagram of the lab with Kali Linux, a virtual switch, Windows Server 2022 and Windows 10"><figcaption>The lab network.</figcaption></figure>
+        <figure class="fit"><img src="img/ai-accuracy.webp" width="1189" height="590" loading="lazy" alt="Bar chart of training and test accuracy for five models. XGBoost scores 0.9986 on test data"><figcaption>Accuracy of the five models.</figcaption></figure>
+        <figure class="fit"><img src="img/ids-features.webp" width="1187" height="790" loading="lazy" alt="Bar chart of the 15 features XGBoost used most, led by the variation in forward packet length"><figcaption>What XGBoost looks at most. Packet length comes first.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h3>AI threat detection</h3>
+      <p class="note">2026. I designed the lab network, developed and tested the detection tool, and put the report together.</p>
+      <p>A tool that watches network traffic and uses machine learning to spot attacks as they happen. The training data comes from a virtual lab network that I designed.</p>
+      <h4>What was done</h4>
+      <ul class="dots">
+        <li>The data set has 101,825 network flows of normal and attack traffic, captured in the lab.</li>
+        <li>Five models were trained to sort flows into normal, denial of service, scanning and attack.</li>
+        <li>XGBoost got 99.86% right on test traffic from the same lab, with a false positive rate of 0.15%.</li>
+        <li>The tool uses XGBoost on live traffic. It marks each alert as confirmed, suspicious or ignored.</li>
+        <li>I tested it with normal traffic, a UDP flood, an SSH brute force attack and a network scan.</li>
+      </ul>
+      <p class="tools">Python, XGBoost, scikit-learn, pandas, Scapy, Wireshark, VirtualBox</p>
+    </div>
+  </article>
+  <article class="project" id="web">
+    <div class="shots" data-shots>
+      <div class="track" tabindex="0" role="group" aria-label="Web application security test pictures">
+        <figure><img src="img/web-nikto.webp" width="1240" height="620" loading="lazy" alt="Nikto scan of OWASP Juice Shop that reports an open ftp folder"><figcaption>Nikto reports the open folder.</figcaption></figure>
+        <figure><img src="img/web-whatweb.webp" width="1240" height="620" loading="lazy" alt="WhatWeb report that identifies OWASP Juice Shop and its jQuery version"><figcaption>WhatWeb identifies the site and what it is built with.</figcaption></figure>
+        <figure><img src="img/web-headers.webp" width="1240" height="620" loading="lazy" alt="Terminal output that shows the web server headers of OWASP Juice Shop"><figcaption>The headers the server sends back.</figcaption></figure>
+        <figure><img src="img/web-nuclei.webp" width="990" height="630" loading="lazy" alt="Nuclei scan that loads 8,701 templates and ends with no results"><figcaption>The Nuclei scan that found nothing.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h3>Web application security test</h3>
+      <p class="note">2025. I did the enumeration and vulnerability scanning, and put the report together.</p>
+      <p>A security test of OWASP Juice Shop, a practice website that is insecure on purpose. The test ran in a private lab. The goal was to find weak points and explain how to fix them.</p>
+      <h4>What was done</h4>
+      <ul class="dots">
+        <li>I found an open file folder that anyone could read.</li>
+        <li>I found error pages that showed internal file paths, and product reviews that showed an admin email address.</li>
+        <li>I found a setting that lets any website request its data.</li>
+        <li>Nuclei loaded 8,701 checks and reported nothing. The manual checks found what it missed.</li>
+        <li>I put together the report, which explains the risks, suggests fixes and includes four security policies.</li>
+      </ul>
+      <p class="tools">Kali Linux, Nmap, Nikto, Nuclei, WhatWeb, curl</p>
+    </div>
+  </article>
+  <article class="project" id="network">
+    <div class="shots" data-shots>
+      <div class="track" tabindex="0" role="group" aria-label="Defense in Depth network pictures">
+        <figure class="fit"><img src="img/did-topology.webp" width="1052" height="936" loading="lazy" alt="Full network diagram with branch offices, firewalls, a DMZ, an R and D zone and three departments"><figcaption>The full network.</figcaption></figure>
+        <figure class="fit"><img src="img/did-network.webp" width="1230" height="400" loading="lazy" alt="Network diagram that links offices in Manama, Riyadh, Doha and Dubai"><figcaption>The links between the offices.</figcaption></figure>
+        <figure class="fit dark"><img src="img/did-ips.webp" width="804" height="209" loading="lazy" alt="Router log with repeated intrusion prevention alerts for ICMP echo requests"><figcaption>Intrusion prevention alerts during the test attack.</figcaption></figure>
+        <figure class="fit dark"><img src="img/did-failover.webp" width="744" height="286" loading="lazy" alt="Cisco ASA settings with two failover groups"><figcaption>The failover settings on the first firewall.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h3>Defense in Depth network</h3>
+      <p class="note">2025. I helped with the network design and IP addressing, and wrote the technical documentation.</p>
+      <p>A secure network for a fictional company with offices in Manama, Riyadh, Doha and Dubai. It has several layers of protection, so one failure does not open the whole network.</p>
+      <h4>What was done</h4>
+      <ul class="dots">
+        <li>Seven encrypted VPN tunnels link the sites. If one fails, traffic takes another path.</li>
+        <li>Two firewalls share the work and can take over from each other.</li>
+        <li>Each department has its own VLAN, and each switch port accepts two known devices at most.</li>
+        <li>In a test attack, the intrusion prevention system detected a network scan and logged it.</li>
+        <li>Administrators log in through one central server.</li>
+      </ul>
+      <p class="tools">EVE-NG, Cisco IOS, Cisco ASA, IPsec VPN, IPS, RADIUS</p>
+    </div>
+  </article>
+  <article class="project" id="grc">
+    <div class="shots" data-shots>
+      <div class="track" tabindex="0" role="group" aria-label="Risk and compliance in Eramba pictures">
+        <figure><img src="img/grc-matrix.webp" width="1500" height="708" loading="lazy" alt="Eramba risk matrix showing risks before and after treatment"><figcaption>The risk matrix, before and after treatment.</figcaption></figure>
+        <figure><img src="img/grc-iso.webp" width="1500" height="707" loading="lazy" alt="Eramba list of five ISO 27001 requirements linked to controls and policies"><figcaption>ISO 27001 requirements linked to controls and policies.</figcaption></figure>
+        <figure><img src="img/grc-risks.webp" width="1500" height="716" loading="lazy" alt="Eramba list of five risks with scores and treatment"><figcaption>The five risks and their scores.</figcaption></figure>
+        <figure><img src="img/grc-flows.webp" width="1500" height="709" loading="lazy" alt="Eramba list of three personal data flows"><figcaption>The personal data flows.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h3>Risk and compliance in Eramba</h3>
+      <p class="note">2026. I was Compliance and Privacy Lead.</p>
+      <p>A compliance programme for a university scenario. It records what could go wrong, which rules apply, and which policies and controls answer them. This was a class exercise.</p>
+      <h4>What was done</h4>
+      <ul class="dots">
+        <li>I imported two frameworks, NIST CSF 2.0 and ISO 27001, and mapped their requirements to controls and policies.</li>
+        <li>I recorded three flows of personal data with their GDPR details, and the three outside companies involved.</li>
+        <li>The risk register has five scored risks, each with a treatment plan.</li>
+        <li>Five policies and four controls with audit records answer those risks.</li>
+        <li>Four incidents are logged, and a dashboard sums everything up for managers.</li>
+      </ul>
+      <p class="tools">Eramba, NIST CSF 2.0, ISO 27001, GDPR</p>
+    </div>
+  </article>
+  <article class="project" id="ml">
+    <div class="shots" data-shots>
+      <div class="track" tabindex="0" role="group" aria-label="Finding attacks with machine learning pictures">
+        <figure class="fit"><img src="img/ai-models.webp" width="1189" height="790" loading="lazy" alt="ROC curves for three models. Random Forest scores 0.982, Gradient Boosting 0.981 and SVM 0.949"><figcaption>How well the three models separate the classes.</figcaption></figure>
+        <figure class="fit"><img src="img/ml-classes.webp" width="1389" height="590" loading="lazy" alt="Bar chart of precision, recall and F1 score for each attack type. Worms score lowest"><figcaption>Results for each attack type. Worms were the hardest.</figcaption></figure>
+        <figure class="fit"><img src="img/ml-types.webp" width="1270" height="589" loading="lazy" alt="Charts of the data by attack type. 14.16% of flows are benign and 85.84% are malicious"><figcaption>What is in the data. Most of it is attack traffic.</figcaption></figure>
+        <figure class="fit"><img src="img/ai-features.webp" width="1189" height="790" loading="lazy" alt="Bar chart of the 15 features the Random Forest used most, led by destination port"><figcaption>What the Random Forest looks at most.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h3>Finding attacks with machine learning</h3>
+      <p class="note">2025</p>
+      <p>A study of how well machine learning can find attacks in network traffic. It compares several models on a ready-made set of traffic.</p>
+      <h4>What was done</h4>
+      <ul class="dots">
+        <li>The data has 21,185 network flows, cut down to the 42 most useful features.</li>
+        <li>Random Forest did best against Gradient Boosting and SVM.</li>
+        <li>It caught 4,129 of 4,160 malicious flows in the test data.</li>
+        <li>Naming the exact attack type was harder, with 81.6% accuracy.</li>
+        <li>Isolation Forest, which learns without labels, found only 30.4% of the threats.</li>
+      </ul>
+      <p class="tools">Python, scikit-learn, pandas</p>
+    </div>
+  </article>
+  <article class="project" id="parkaat">
+    <div class="shots" data-shots>
+      <div class="track" tabindex="0" role="group" aria-label="Parkaat smart parking pictures">
+        <figure class="fit tint"><img src="img/parkaat-app.webp" width="1500" height="750" loading="lazy" alt="Three app screens: the home page, a map of car parks in Bahrain and the page of one mall"><figcaption>The home page, the map and one car park.</figcaption></figure>
+        <figure class="fit tint"><img src="img/parkaat-spaces.webp" width="1500" height="750" loading="lazy" alt="Three app screens: free spaces on each floor, parking options with prices and the account page"><figcaption>Free spaces, parking options and the account page.</figcaption></figure>
+        <figure class="fit"><img src="img/parkaat-system.webp" width="800" height="567" loading="lazy" alt="Drawing of a car park with sensors, cameras, a kiosk, a server and a database"><figcaption>How the parts connect. Drawn in Icograms.</figcaption></figure>
+        <figure class="fit"><img src="img/parkaat-survey.webp" width="900" height="950" loading="lazy" alt="Two pie charts from 14 answers. 78.6% would use an app that finds a space and 64.3% would let a safe machine park their car"><figcaption>Two of the survey answers.</figcaption></figure>
+        <figure class="fit"><img src="img/parkaat-plan.webp" width="1500" height="678" loading="lazy" alt="Gantt chart of the project tasks across 2025"><figcaption>The project plan.</figcaption></figure>
+      </div>
+    </div>
+    <div>
+      <h3>Parkaat smart parking</h3>
+      <p class="note">2025. Project manager.</p>
+      <p>A plan and app design for smart parking in Bahrain. Sensors and cameras count the free spaces, and the app guides drivers to one. It is a design and a prototype, not a finished system.</p>
+      <h4>What was done</h4>
+      <ul class="dots">
+        <li>Project management covered the meetings, the scope and the change requests.</li>
+        <li>In a survey of 14 people, 11 would use an app to find a space.</li>
+        <li>The app has a map of car parks, free spaces on each floor, valet booking and a way to find your car.</li>
+        <li>The design includes an automated tower that parks the car for you.</li>
+        <li>The plan has a Gantt chart, a critical path and a register of 12 risks.</li>
+      </ul>
+      <p class="tools">Project planning, app design, user survey, risk management</p>
+    </div>
+  </article>
+  </div>
+</section>
+
+<section id="experience" class="wrap">
+  <h2>Experience</h2>
+  <ol class="jobs">
+    <li>
+      <p class="when">September to December 2026</p>
+      <div><h3>Cybersecurity Trainee (SOC), Beyon Cyber</h3>
+      <ul>
+        <li>Investigated a simulated web server compromise with KQL, and traced the web shell to an outdated upload component.</li>
+        <li>Investigated a simulated phishing case where a stolen session token bypassed MFA. I built the timeline from 10 log tables, extracted the indicators and recommended containment steps.</li>
+        <li>Worked through alert handling on Orryx, Beyon Cyber's AI-powered SOC platform, and through VPN and firewall incidents.</li>
+        <li>Practised threat intelligence with the Diamond Model, indicator pivoting, MITRE ATT&amp;CK and CWE.</li>
+      </ul></div>
+    </li>
+    <li>
+      <p class="when">June to August 2026</p>
+      <div><h3>Digital Forensics Intern, Ministry of Interior</h3>
+      <ul>
+        <li>Helped acquire, preserve and analyse digital evidence from computers, phones and storage media.</li>
+        <li>Got hands-on exposure to forensic extraction tools and evidence handling procedures.</li>
+      </ul></div>
+    </li>
+    <li>
+      <p class="when">June to August 2025</p>
+      <div><h3>Information Security Intern, Ministry of Interior</h3>
+      <ul>
+        <li>Took part in security monitoring, vulnerability assessments, log analysis and incident investigation.</li>
+        <li>Supported awareness work on phishing and social engineering.</li>
+      </ul></div>
+    </li>
+    <li>
+      <p class="when">July to August 2024</p>
+      <div><h3>Power and Network Engineering Intern, Aluminium Bahrain (Alba)</h3>
+      <ul>
+        <li>Saw SCADA systems, enterprise networks and OT environments at work.</li>
+        <li>Helped troubleshoot network and operational problems.</li>
+      </ul></div>
+    </li>
+  </ol>
+</section>
+
+<section id="skills" class="band">
+  <div class="wrap split">
+    <div>
+      <h2>Certifications</h2>
+      <ul class="certs">
+        <li><b>Cisco Certified Network Associate (CCNA)</b><span>2025, valid to August 2028</span></li>
+        <li><b>Fortinet NSE 1, NSE 2 and NSE 3</b><span>2026</span></li>
+        <li><b>HCIA-Security V4.0, course</b><span>Huawei ICT Academy, 2025</span></li>
+        <li><b>Digital Power, course</b><span>Huawei ICT Academy, 2026</span></li>
+      </ul>
+      <h2>Education</h2>
+      <p><b>Bachelor of ICT, Cyber Security</b><br>Bahrain Polytechnic, 2023 to present.</p>
+    </div>
+    <div>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <div><dt>Security operations</dt><dd>SIEM and XDR monitoring, IDS and IPS, incident response, threat intelligence, threat hunting</dd></div>
+        <div><dt>Security architecture</dt><dd>Defense in depth, Zero Trust, segmentation, VLANs, ACLs, VPNs, AAA, DMZ design</dd></div>
+        <div><dt>Governance and frameworks</dt><dd>GRC, MITRE ATT&amp;CK, NIST CSF 2.0, ISO 27001</dd></div>
+        <div><dt>AI and development</dt><dd>Python, machine learning, scikit-learn, XGBoost, pandas</dd></div>
+        <div><dt>Infrastructure</dt><dd>Routing and switching, virtualization, SCADA and OT environments</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="wrap contact">
+  <h2>Contact</h2>
+  <p class="lead">If you work in OT security or threat intelligence, I would like to hear from you.</p>
+  <p class="mail"><a href="mailto:alghaleya.6@gmail.com">alghaleya.6@gmail.com</a></p>
+  <p class="actions">
+    <a class="btn" href="https://www.linkedin.com/in/alghaleya-almahmeed-500836294">LinkedIn</a>
+    <a class="btn" href="https://github.com/alghaleya6">GitHub</a>
+    <a class="btn" href="Alghaleya_Almahmeed_CV.pdf?v=2">Open my CV</a>
+  </p>
+</section>
+</main>
+<footer class="wrap"><p>© 2026 Alghaleya Almahmeed, Bahrain</p></footer>
+<script src="script.js?v=4"></script>
+</body>
+</html>
